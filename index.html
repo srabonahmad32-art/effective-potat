@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pokemon Battle Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Pokemon Battle Arena</h1>
+
+<div class="teamBuilder">
+
+<h2>Team Builder</h2>
+
+<select id="p1picker"></select>
+<button onclick="addPokemon(1)">Add P1</button>
+
+<select id="p2picker"></select>
+<button onclick="addPokemon(2)">Add P2</button>
+
+<div id="p1team"></div>
+<div id="p2team"></div>
+
+<button onclick="startBattle()">Start Battle</button>
+
+</div>
+
+<div class="battle">
+
+<div class="player">
+<h2>Player 1</h2>
+<img id="p1sprite">
+<p id="p1name"></p>
+<p>HP: <span id="p1hp"></span></p>
+
+<button onclick="useMove(1,'flamethrower')">Flamethrower</button>
+<button onclick="useMove(1,'thunderbolt')">Thunderbolt</button>
+<button onclick="mega(1)">Mega</button>
+<button onclick="zmove(1)">Z Move</button>
+<button onclick="dynamax(1)">Dynamax</button>
+<button onclick="gigantamax(1)">Gigantamax</button>
+
+</div>
+
+<div class="player">
+
+<h2>Player 2</h2>
+<img id="p2sprite">
+<p id="p2name"></p>
+<p>HP: <span id="p2hp"></span></p>
+
+<button onclick="aiTurn()">AI Move</button>
+
+</div>
+
+</div>
+
+<div id="log"></div>
+
+<script src="pokedex.js"></script>
+<script src="moves.js"></script>
+<script src="teamBuilder.js"></script>
+<script src="ai.js"></script>
+<script src="animations.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
